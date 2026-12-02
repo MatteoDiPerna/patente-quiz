@@ -1,0 +1,246 @@
+{
+  "generated_at": "2026-12-02",
+  "list_version": "MIT-2024-19281",
+  "source_sha256": "ae6abe5095c23cfbc55ecb01abc117bcb98d49f90a356ac3df1ec470e77c20d6",
+  "official_total": 7185,
+  "imported_total": 7185,
+  "verified_total": 7185,
+  "missing_total": 0,
+  "coverage_pct": 100.0,
+  "gates": {
+    "G0_manifest_and_legal": true,
+    "G1_coverage_99_5pct": true,
+    "G2_all_verified": true,
+    "G3_figures_95pct": true,
+    "F3_canonical_export": true,
+    "F3_db_import": true,
+    "F3_complete": true
+  },
+  "topics": [
+    {
+      "topic_id": "T01",
+      "name": "Definizioni stradali e di traffico",
+      "official": 583,
+      "imported": 583,
+      "verified": 583,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T02",
+      "name": "Segnali di pericolo",
+      "official": 662,
+      "imported": 662,
+      "verified": 662,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T03",
+      "name": "Segnali di divieto",
+      "official": 521,
+      "imported": 521,
+      "verified": 521,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T04",
+      "name": "Segnali di obbligo",
+      "official": 433,
+      "imported": 433,
+      "verified": 433,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T05",
+      "name": "Segnali di precedenza",
+      "official": 243,
+      "imported": 243,
+      "verified": 243,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T06",
+      "name": "Segnaletica orizzontale e segni sugli ostacoli",
+      "official": 261,
+      "imported": 261,
+      "verified": 261,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T07",
+      "name": "Semafori e segnalazioni degli agenti del traffico",
+      "official": 253,
+      "imported": 253,
+      "verified": 253,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T08",
+      "name": "Segnali di indicazione",
+      "official": 416,
+      "imported": 416,
+      "verified": 416,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T09",
+      "name": "Segnali complementari, temporanei e di cantiere",
+      "official": 181,
+      "imported": 181,
+      "verified": 181,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T10",
+      "name": "Pannelli integrativi dei segnali",
+      "official": 263,
+      "imported": 263,
+      "verified": 263,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T11",
+      "name": "Limiti di velocità, pericolo e passaggi a livello",
+      "official": 265,
+      "imported": 265,
+      "verified": 265,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T12",
+      "name": "Distanza di sicurezza",
+      "official": 121,
+      "imported": 121,
+      "verified": 121,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T13",
+      "name": "Norme di circolazione e posizione sulla carreggiata",
+      "official": 375,
+      "imported": 375,
+      "verified": 375,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T14",
+      "name": "Esempi di precedenza agli incroci",
+      "official": 415,
+      "imported": 415,
+      "verified": 415,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T15",
+      "name": "Norme sul sorpasso",
+      "official": 156,
+      "imported": 156,
+      "verified": 156,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T16",
+      "name": "Fermata, sosta, arresto e partenza",
+      "official": 241,
+      "imported": 241,
+      "verified": 241,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T17",
+      "name": "Ingombro della carreggiata, veicolo fermo e autostrade",
+      "official": 358,
+      "imported": 358,
+      "verified": 358,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T18",
+      "name": "Uso delle luci, dispositivi acustici, spie e simboli",
+      "official": 176,
+      "imported": 176,
+      "verified": 176,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T19",
+      "name": "Cinture di sicurezza, seggiolini, casco e dispositivi",
+      "official": 138,
+      "imported": 138,
+      "verified": 138,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T20",
+      "name": "Patenti, documenti di circolazione e sanzioni",
+      "official": 243,
+      "imported": 243,
+      "verified": 243,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T21",
+      "name": "Prevenzione e comportamento in caso di incidente",
+      "official": 181,
+      "imported": 181,
+      "verified": 181,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T22",
+      "name": "Condizioni fisiche, alcool, droga e primo soccorso",
+      "official": 131,
+      "imported": 131,
+      "verified": 131,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T23",
+      "name": "Responsabilità civile, penale e assicurazione RCA",
+      "official": 107,
+      "imported": 107,
+      "verified": 107,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T24",
+      "name": "Consumi, ambiente e inquinamento",
+      "official": 103,
+      "imported": 103,
+      "verified": 103,
+      "missing": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "topic_id": "T25",
+      "name": "Elementi del veicolo, manutenzione e tenuta di strada",
+      "official": 359,
+      "imported": 359,
+      "verified": 359,
+      "missing": 0,
+      "coverage_pct": 100.0
+    }
+  ]
+}

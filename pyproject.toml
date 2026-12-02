@@ -1,0 +1,10 @@
+[project]
+name = "patente-quiz"
+version = "0.0.0"
+description = "Data pipeline for Italian driving license B quiz (MIT listato)"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["scripts"]
+pythonpath = ["scripts"]

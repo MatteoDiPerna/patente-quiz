@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+node_modules/
+.next/
+# Figura quiz: committare dopo `npm run figures:map` (richiesto su Netlify)
+# public/figures/
+research/listato_parsed.json
+research/patente.db
+research/patente.db-journal

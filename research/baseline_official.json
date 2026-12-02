@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-02",
+  "list_version": "MIT-2024-19281",
+  "source_file": "research/LISTATO_definitivo_2024.txt",
+  "source_sha256": "ae6abe5095c23cfbc55ecb01abc117bcb98d49f90a356ac3df1ec470e77c20d6",
+  "baseline": {
+    "totals": {
+      "blocks": 701,
+      "statements": 7185,
+      "blocks_with_figure_ref": 327,
+      "vero": 3612,
+      "falso": 3573
+    },
+    "topics": [
+      {
+        "topic_id": "T01",
+        "name": "Definizioni stradali e di traffico",
+        "blocks": 52,
+        "statements": 583,
+        "blocks_with_figure_ref": 3,
+        "vero": 295,
+        "falso": 288
+      },
+      {
+        "topic_id": "T02",
+        "name": "Segnali di pericolo",
+        "blocks": 54,
+        "statements": 662,
+        "blocks_with_figure_ref": 47,
+        "vero": 322,
+        "falso": 340
+      },
+      {
+        "topic_id": "T03",
+        "name": "Segnali di divieto",
+        "blocks": 45,
+        "statements": 521,
+        "blocks_with_figure_ref": 40,
+        "vero": 255,
+        "falso": 266
+      },
+      {
+        "topic_id": "T04",
+        "name": "Segnali di obbligo",
+        "blocks": 40,
+        "statements": 433,
+        "blocks_with_figure_ref": 39,
+        "vero": 204,
+        "falso": 229
+      },
+      {
+        "topic_id": "T05",
+        "name": "Segnali di precedenza",
+        "blocks": 20,
+        "statements": 243,
+        "blocks_with_figure_ref": 19,
+        "vero": 119,
+        "falso": 124
+      },
+      {
+        "topic_id": "T06",
+        "name": "Segnaletica orizzontale e segni sugli ostacoli",
+        "blocks": 30,
+        "statements": 261,
+        "blocks_with_figure_ref": 23,
+        "vero": 131,
+        "falso": 130
+      },
+      {
+        "topic_id": "T07",
+        "name": "Semafori e segnalazioni degli agenti del traffico",
+        "blocks": 27,
+        "statements": 253,
+        "blocks_with_figure_ref": 22,
+        "vero": 118,
+        "falso": 135
+      },
+      {
+        "topic_id": "T08",
+        "name": "Segnali di indicazione",
+        "blocks": 43,
+        "statements": 416,
+        "blocks_with_figure_ref": 43,
+        "vero": 196,
+        "falso": 220
+      },
+      {
+        "topic_id": "T09",
+        "name": "Segnali complementari, temporanei e di cantiere",
+        "blocks": 19,
+        "statements": 181,
+        "blocks_with_figure_ref": 19,
+        "vero": 86,
+        "falso": 95
+      },
+      {
+        "topic_id": "T10",
+        "name": "Pannelli integrativi dei segnali",
+        "blocks": 25,
+        "statements": 263,
+        "blocks_with_figure_ref": 11,
+        "vero": 126,
+        "falso": 137
+      },
+      {
+        "topic_id": "T11",
+        "name": "Limiti di velocità, pericolo e passaggi a livello",
+        "blocks": 20,
+        "statements": 265,
+        "blocks_with_figure_ref": 0,
+        "vero": 146,
+        "falso": 119
+      },
+      {
+        "topic_id": "T12",
+        "name": "Distanza di sicurezza",
+        "blocks": 13,
+        "statements": 121,
+        "blocks_with_figure_ref": 0,
+        "vero": 58,
+        "falso": 63
+      },
+      {
+        "topic_id": "T13",
+        "name": "Norme di circolazione e posizione sulla carreggiata",
+        "blocks": 38,
+        "statements": 375,
+        "blocks_with_figure_ref": 2,
+        "vero": 195,
+        "falso": 180
+      },
+      {
+        "topic_id": "T14",
+        "name": "Esempi di precedenza agli incroci",
+        "blocks": 49,
+        "statements": 415,
+        "blocks_with_figure_ref": 49,
+        "vero": 211,
+        "falso": 204
+      },
+      {
+        "topic_id": "T15",
+        "name": "Norme sul sorpasso",
+        "blocks": 10,
+        "statements": 156,
+        "blocks_with_figure_ref": 0,
+        "vero": 82,
+        "falso": 74
+      },
+      {
+        "topic_id": "T16",
+        "name": "Fermata, sosta, arresto e partenza",
+        "blocks": 25,
+        "statements": 241,
+        "blocks_with_figure_ref": 0,
+        "vero": 135,
+        "falso": 106
+      },
+      {
+        "topic_id": "T17",
+        "name": "Ingombro della carreggiata, veicolo fermo e autostrade",
+        "blocks": 44,
+        "statements": 358,
+        "blocks_with_figure_ref": 1,
+        "vero": 189,
+        "falso": 169
+      },
+      {
+        "topic_id": "T18",
+        "name": "Uso delle luci, dispositivi acustici, spie e simboli",
+        "blocks": 22,
+        "statements": 176,
+        "blocks_with_figure_ref": 9,
+        "vero": 90,
+        "falso": 86
+      },
+      {
+        "topic_id": "T19",
+        "name": "Cinture di sicurezza, seggiolini, casco e dispositivi",
+        "blocks": 13,
+        "statements": 138,
+        "blocks_with_figure_ref": 0,
+        "vero": 72,
+        "falso": 66
+      },
+      {
+        "topic_id": "T20",
+        "name": "Patenti, documenti di circolazione e sanzioni",
+        "blocks": 20,
+        "statements": 243,
+        "blocks_with_figure_ref": 0,
+        "vero": 121,
+        "falso": 122
+      },
+      {
+        "topic_id": "T21",
+        "name": "Prevenzione e comportamento in caso di incidente",
+        "blocks": 14,
+        "statements": 181,
+        "blocks_with_figure_ref": 0,
+        "vero": 96,
+        "falso": 85
+      },
+      {
+        "topic_id": "T22",
+        "name": "Condizioni fisiche, alcool, droga e primo soccorso",
+        "blocks": 19,
+        "statements": 131,
+        "blocks_with_figure_ref": 0,
+        "vero": 66,
+        "falso": 65
+      },
+      {
+        "topic_id": "T23",
+        "name": "Responsabilità civile, penale e assicurazione RCA",
+        "blocks": 13,
+        "statements": 107,
+        "blocks_with_figure_ref": 0,
+        "vero": 52,
+        "falso": 55
+      },
+      {
+        "topic_id": "T24",
+        "name": "Consumi, ambiente e inquinamento",
+        "blocks": 15,
+        "statements": 103,
+        "blocks_with_figure_ref": 0,
+        "vero": 61,
+        "falso": 42
+      },
+      {
+        "topic_id": "T25",
+        "name": "Elementi del veicolo, manutenzione e tenuta di strada",
+        "blocks": 31,
+        "statements": 359,
+        "blocks_with_figure_ref": 0,
+        "vero": 186,
+        "falso": 173
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-02",
+  "list_version": "MIT-2024-19281",
+  "storage": "research/listato_parsed.json",
+  "storage_export": "research/listato_parsed.json",
+  "storage_db": "sqlite:patente.db",
+  "export_verified": true,
+  "note": "SQLite interim DB; prefer PostgreSQL in production",
+  "topics": {
+    "T01": {
+      "imported": 583,
+      "verified": 583,
+      "approved": 583,
+      "with_image": 26
+    },
+    "T02": {
+      "imported": 662,
+      "verified": 662,
+      "approved": 662,
+      "with_image": 562
+    },
+    "T03": {
+      "imported": 521,
+      "verified": 521,
+      "approved": 521,
+      "with_image": 453
+    },
+    "T04": {
+      "imported": 433,
+      "verified": 433,
+      "approved": 433,
+      "with_image": 423
+    },
+    "T05": {
+      "imported": 243,
+      "verified": 243,
+      "approved": 243,
+      "with_image": 231
+    },
+    "T06": {
+      "imported": 261,
+      "verified": 261,
+      "approved": 261,
+      "with_image": 194
+    },
+    "T07": {
+      "imported": 253,
+      "verified": 253,
+      "approved": 253,
+      "with_image": 216
+    },
+    "T08": {
+      "imported": 416,
+      "verified": 416,
+      "approved": 416,
+      "with_image": 416
+    },
+    "T09": {
+      "imported": 181,
+      "verified": 181,
+      "approved": 181,
+      "with_image": 181
+    },
+    "T10": {
+      "imported": 263,
+      "verified": 263,
+      "approved": 263,
+      "with_image": 111
+    },
+    "T11": {
+      "imported": 265,
+      "verified": 265,
+      "approved": 265,
+      "with_image": 0
+    },
+    "T12": {
+      "imported": 121,
+      "verified": 121,
+      "approved": 121,
+      "with_image": 0
+    },
+    "T13": {
+      "imported": 375,
+      "verified": 375,
+      "approved": 375,
+      "with_image": 17
+    },
+    "T14": {
+      "imported": 415,
+      "verified": 415,
+      "approved": 415,
+      "with_image": 415
+    },
+    "T15": {
+      "imported": 156,
+      "verified": 156,
+      "approved": 156,
+      "with_image": 0
+    },
+    "T16": {
+      "imported": 241,
+      "verified": 241,
+      "approved": 241,
+      "with_image": 0
+    },
+    "T17": {
+      "imported": 358,
+      "verified": 358,
+      "approved": 358,
+      "with_image": 14
+    },
+    "T18": {
+      "imported": 176,
+      "verified": 176,
+      "approved": 176,
+      "with_image": 71
+    },
+    "T19": {
+      "imported": 138,
+      "verified": 138,
+      "approved": 138,
+      "with_image": 0
+    },
+    "T20": {
+      "imported": 243,
+      "verified": 243,
+      "approved": 243,
+      "with_image": 0
+    },
+    "T21": {
+      "imported": 181,
+      "verified": 181,
+      "approved": 181,
+      "with_image": 0
+    },
+    "T22": {
+      "imported": 131,
+      "verified": 131,
+      "approved": 131,
+      "with_image": 0
+    },
+    "T23": {
+      "imported": 107,
+      "verified": 107,
+      "approved": 107,
+      "with_image": 0
+    },
+    "T24": {
+      "imported": 103,
+      "verified": 103,
+      "approved": 103,
+      "with_image": 0
+    },
+    "T25": {
+      "imported": 359,
+      "verified": 359,
+      "approved": 359,
+      "with_image": 0
+    }
+  },
+  "totals": {
+    "imported": 7185,
+    "verified": 7185,
+    "approved": 7185,
+    "with_image": 3330
+  }
+}

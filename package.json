@@ -1,0 +1,54 @@
+{
+  "name": "patente-quiz",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "research:baseline": "python tools/research/baseline.py",
+    "research:coverage": "python tools/research/coverage.py",
+    "research:export": "python tools/research/export_parsed.py",
+    "research:verify": "python tools/research/verify_export.py",
+    "research:all": "npm run research:baseline && npm run research:export && npm run research:verify && npm run figures:baseline && npm run research:coverage",
+    "test:listato": "python packages/listato-parser/tests/test_parser.py",
+    "test:exam": "python tools/test_exam_scoring.py",
+    "test:all": "npm run test:listato && npm run test:exam",
+    "figures:extract": "python tools/research/extract_figures_pdf.py",
+    "figures:map": "python tools/research/map_figure_refs.py",
+    "figures:baseline": "python tools/research/figures_baseline.py",
+    "db:up": "docker compose -f infra/local/docker-compose.yml up -d",
+    "db:import:pg": "python tools/db/import_postgres.py",
+    "db:import:sqlite": "python tools/db/import_sqlite.py",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate deploy",
+    "prisma:push": "prisma db push",
+    "prisma:seed": "tsx prisma/seed.ts",
+    "setup:db": "npm run prisma:push && npm run prisma:seed"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.1.0",
+    "bcryptjs": "^2.4.3",
+    "next": "^15.1.0",
+    "next-auth": "^4.24.11",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.1",
+    "@types/react-dom": "^19.0.2",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "prisma": "^6.1.0",
+    "tailwindcss": "^3.4.16",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "@netlify/plugin-nextjs": "^5.11.2"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  }
+}

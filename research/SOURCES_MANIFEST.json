@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "project": "patente-quiz",
+  "generated_at": "2026-12-02",
+  "official_list_versions": [
+    {
+      "code": "MIT-2024-19281",
+      "circolare": "prot. 19281 del 05/07/2024",
+      "primary_artifact": "LISTATO_definitivo_2024.txt",
+      "in_exam_use": "unknown_pending_provvedimento",
+      "notes": "Listato pubblicato; data messa in esercizio da provvedimento MIT (traduzioni FR/DE + audio)."
+    }
+  ],
+  "artifacts": [
+    {
+      "filename": "LISTATO_definitivo_2024.txt",
+      "path": "D:\\progetti\\patente-quiz\\research\\LISTATO_definitivo_2024.txt",
+      "url": "https://www.mit.gov.it/nfsmitgov/files/media/normativa/2024-07/LISTATO_definitivo%20%281%29.txt",
+      "description": "MIT Circ. 19281 listato testo",
+      "sha256": "ae6abe5095c23cfbc55ecb01abc117bcb98d49f90a356ac3df1ec470e77c20d6",
+      "size_bytes": 781528,
+      "downloaded_at": "2025-12-02"
+    },
+    {
+      "filename": "scheda_sintesi_19281.pdf",
+      "path": "D:\\progetti\\patente-quiz\\research\\scheda_sintesi_19281.pdf",
+      "url": "https://www.mit.gov.it/nfsmitgov/files/media/normativa/2024-07/scheda%20di%20sintesi%20nuovo%20listato%20patenti%20A1%2C%20A2%2C%20A%2C%20B1%2C%20B%20con%20codice%2096%2C%20BE.pdf",
+      "description": "MIT Circ. 19281 scheda sintesi",
+      "sha256": "53a746742645f609ef11ee39ed94d3df6f80096bca3138a2316454ac7857d11b",
+      "size_bytes": 606439,
+      "downloaded_at": "2025-12-02"
+    },
+    {
+      "filename": "210926_Conseguimento_A-B_italiano.pdf",
+      "url": "https://www.ilportaledellautomobilista.it/documents/56611/57319/210926_Conseguimento+A-B+italiano.pdf/07091bb8-a16b-4fa1-b921-4fd21fa5b650",
+      "description": "Portale Automobilista — listato Conseguimento A-B (figure + testi PDF 2021/2026)",
+      "path": "D:\\progetti\\patente-quiz\\research\\210926_Conseguimento_A-B_italiano.pdf",
+      "sha256": "fc52aaabda2256eaa711b30a85505316c9f563a9d632d210fa8e0c9aa84bf239",
+      "size_bytes": 25185962,
+      "downloaded_at": "2026-12-02"
+    }
+  ]
+}

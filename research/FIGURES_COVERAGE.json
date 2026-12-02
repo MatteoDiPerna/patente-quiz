@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-02",
+  "unique_figure_refs_in_listato_2024": 276,
+  "blocks_with_figure_ref": 327,
+  "pdf_images_extracted_unique": 408,
+  "ministry_ids_mapped": 272,
+  "map_json_mapped_count": 272,
+  "ministry_ids_mapped_pct": 98.55,
+  "gate_g3_95pct": true,
+  "unmapped_refs_sample": [
+    86,
+    166,
+    167,
+    562
+  ],
+  "note": "Mapping via Portale PDF 2021 text anchoring; 2024 listato wording may differ slightly"
+}

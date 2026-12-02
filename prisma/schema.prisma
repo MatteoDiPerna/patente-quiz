@@ -1,0 +1,132 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String   @map("password_hash")
+  name         String?
+  role         UserRole @default(USER)
+  createdAt    DateTime @default(now()) @map("created_at")
+  examSessions ExamSession[]
+  topicStats   UserTopicStat[]
+
+  @@map("users")
+}
+
+enum UserRole {
+  USER
+  ADMIN
+}
+
+model ListVersion {
+  id             String      @id @default(uuid())
+  code           String      @unique
+  sourceUrl      String?     @map("source_url")
+  sourceSha256   String?     @map("source_sha256")
+  statementCount Int         @map("statement_count")
+  inExamUse      Boolean     @default(false) @map("in_exam_use")
+  importedAt     DateTime    @default(now()) @map("imported_at")
+  statements     Statement[]
+
+  @@map("list_versions")
+}
+
+model Topic {
+  id                    String          @id
+  name                  String
+  sortOrder             Int             @map("sort_order")
+  examQuestionsPerSheet Int             @default(1) @map("exam_questions_per_sheet")
+  statements            Statement[]
+  topicStats            UserTopicStat[]
+
+  @@map("topics")
+}
+
+model Statement {
+  id                 String        @id @default(uuid())
+  listVersionId      String        @map("list_version_id")
+  topicId            String        @map("topic_id")
+  blockId            String        @map("block_id")
+  ministryKey        String        @map("ministry_key")
+  text               String
+  correctAnswer      Boolean       @map("correct_answer")
+  figureRef          Int?          @map("figure_ref")
+  imagePath          String?       @map("image_path")
+  verificationStatus String        @default("APPROVED") @map("verification_status")
+  listVersion        ListVersion   @relation(fields: [listVersionId], references: [id])
+  topic              Topic         @relation(fields: [topicId], references: [id])
+  examAnswers        ExamAnswer[]
+
+  @@unique([listVersionId, ministryKey])
+  @@index([topicId])
+  @@index([listVersionId, topicId])
+  @@map("statements")
+}
+
+enum ExamKind {
+  TOPIC_PRACTICE
+  OFFICIAL_SIMULATION
+  OFFICIAL_WEIGHTED_2024
+  WRONG_REVIEW
+}
+
+enum ExamStatus {
+  IN_PROGRESS
+  SUBMITTED
+  EXPIRED
+}
+
+model ExamSession {
+  id              String       @id @default(cuid())
+  userId          String       @map("user_id")
+  kind            ExamKind
+  status          ExamStatus   @default(IN_PROGRESS)
+  topicId         String?      @map("topic_id")
+  listVersionId   String?      @map("list_version_id")
+  questionCount   Int          @map("question_count")
+  durationLimitSec Int         @map("duration_limit_sec")
+  maxErrors       Int          @map("max_errors")
+  startedAt       DateTime     @default(now()) @map("started_at")
+  submittedAt     DateTime?    @map("submitted_at")
+  errorCount      Int?         @map("error_count")
+  passed          Boolean?     @map("passed")
+  user            User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  answers         ExamAnswer[]
+
+  @@index([userId])
+  @@map("exam_sessions")
+}
+
+model ExamAnswer {
+  id           String      @id @default(cuid())
+  examId       String      @map("exam_id")
+  statementId  String      @map("statement_id")
+  position     Int
+  userAnswer   Boolean?    @map("user_answer")
+  isCorrect    Boolean?    @map("is_correct")
+  exam         ExamSession @relation(fields: [examId], references: [id], onDelete: Cascade)
+  statement    Statement   @relation(fields: [statementId], references: [id])
+
+  @@unique([examId, position])
+  @@map("exam_answers")
+}
+
+model UserTopicStat {
+  userId        String @map("user_id")
+  topicId       String @map("topic_id")
+  totalAnswers  Int    @default(0) @map("total_answers")
+  correctAnswers Int   @default(0) @map("correct_answers")
+  user          User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  topic         Topic  @relation(fields: [topicId], references: [id])
+
+  @@id([userId, topicId])
+  @@map("user_topic_stats")
+}
