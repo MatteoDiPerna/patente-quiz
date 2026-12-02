@@ -88,7 +88,8 @@ Dettaglio variabili: `infra/database/neon.env.example` e `infra/database/README.
 | `DATABASE_URL` | URL pooled Neon |
 | `DIRECT_DATABASE_URL` | URL direct Neon (necessario al build Prisma se usi migrate; consigliato impostarlo) |
 | `NEXTAUTH_SECRET` | Stringa casuale lunga (`openssl rand -base64 32`) |
-| `NEXTAUTH_URL` | `https://<nome-sito>.netlify.app` (poi dominio custom se presente) |
+| `NEXTAUTH_URL` | `https://patente-quiz.netlify.app` (o il tuo URL esatto, **obbligatorio** se login dà Server error) |
+| `NEXTAUTH_SECRET` | **Obbligatorio** in production (senza → `/api/auth/error`) |
 | `NODE_VERSION` | `20` (già in `netlify.toml`) |
 
 4. **Non** eseguire `prisma:seed` nel comando di build Netlify (lento, rischio timeout). Seed solo da locale verso Neon.
