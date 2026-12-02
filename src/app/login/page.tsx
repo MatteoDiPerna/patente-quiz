@@ -15,7 +15,11 @@ export default function LoginPage() {
   async function onSubmit(e: React.FormEvent) {
     e.preventDefault();
     const res = await signIn("credentials", { email, password, redirect: false });
-    if (res?.error) setError(loginStrings.invalidCredentials);
+    if (res?.error === "Configuration") {
+      setError(
+        "Configurazione auth su Netlify: imposta NEXTAUTH_SECRET e NEXTAUTH_URL, poi redeploy. Vedi /api/health"
+      );
+    } else if (res?.error) setError(loginStrings.invalidCredentials);
     else router.push("/dashboard");
   }
 
