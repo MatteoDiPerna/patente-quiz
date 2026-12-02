@@ -136,6 +136,18 @@ async function main() {
     update: {},
   });
 
+  const deaHash = await bcrypt.hash("dea-quiz", 10);
+  await prisma.user.upsert({
+    where: { email: "dea@patente-quiz.local" },
+    create: {
+      email: "dea@patente-quiz.local",
+      passwordHash: deaHash,
+      name: "Dea",
+      role: "USER",
+    },
+    update: { name: "Dea", passwordHash: deaHash },
+  });
+
   console.log(`Seeded ${data.statements.length} statements, list ${listVersion.code}`);
 }
 

@@ -24,6 +24,7 @@
     "prisma:migrate": "prisma migrate deploy",
     "prisma:push": "prisma db push",
     "prisma:seed": "tsx prisma/seed.ts",
+    "user:dea": "tsx prisma/upsert-dea.ts",
     "setup:db": "npm run prisma:push && npm run prisma:seed"
   },
   "dependencies": {

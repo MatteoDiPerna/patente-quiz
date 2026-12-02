@@ -1,5 +1,5 @@
 export const homeStrings = {
-  title: "Preparazione esame teorico patente B",
+  title: "Preparazione esame teorico patente B per Dea",
   intro:
     "Quiz dal listato del Ministero delle Infrastrutture e dei Trasporti (MIT Circ. 19281). Strumento didattico indipendente — non affiliato al MIT.",
   bullets: [
